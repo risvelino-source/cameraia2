@@ -1,0 +1,22 @@
+CÂMERA IA PRO - COMO GERAR O APK USANDO SOMENTE O CELULAR
+
+Este projeto ainda é uma versão inicial: câmera traseira e captura de fotos.
+A melhoria por inteligência artificial e controles DSLR avançados ainda não foram implementados.
+
+MÉTODO PELO GITHUB (usa a compilação na nuvem):
+1. No Chrome do Android, entre em https://github.com/ e crie uma conta ou faça login.
+2. Toque no + e escolha New repository. Nome: CameraIAPro. Marque Public (ou use Private, se preferir) e crie.
+3. No repositório, escolha Add file > Upload files.
+4. Extraia este ZIP no celular usando o app Arquivos. Envie o CONTEÚDO da pasta CameraIAPro para a raiz do repositório, preservando a pasta .github e o arquivo .github/workflows/build-apk.yml.
+   Se o seletor não mostrar arquivos ocultos, use a opção de mostrar arquivos ocultos ou envie a pasta .github separadamente.
+5. Faça Commit changes na branch main.
+6. Abra a aba Actions do repositório. Se necessário, entre em “Construir APK Android” e aguarde o workflow terminar com um visto verde.
+7. Abra a execução concluída. Na parte inferior, em Artifacts, baixe CameraIAPro-debug-apk.
+8. Abra o ZIP baixado e extraia app-debug.apk.
+9. Toque no APK. Se o Android bloquear, permita “Instalar apps desconhecidos” para o navegador ou app Arquivos que você usou, e tente novamente.
+10. Após instalar, abra Câmera IA Pro e permita o acesso à câmera.
+
+IMPORTANTE:
+- O APK gerado é de teste (debug), não é uma versão publicada na Play Store.
+- Não compartilhe publicamente credenciais ou chaves.
+- A versão atual não inclui IA real; a IA será adicionada em uma próxima etapa.
